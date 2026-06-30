@@ -1,0 +1,7 @@
+{
+    "timezone": "auto",
+    "wind_speed_unit": "mph",
+    "temperature_unit": "fahrenheit",
+    "precipitation_unit": "mm",
+    "forecast_days": 10
+}
